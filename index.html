@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Inclusão Mais +</title>
+<link rel="icon" type="image/png" href="/img/icon/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/img/icon/favicon.svg" />
+<link rel="shortcut icon" href="/img/icon/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/img/icon/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-title" content="Inclusão Mais+" />
+<link rel="manifest" href="/img/icon/site.webmanifest" />
+    <link rel="stylesheet" href="css/styles.css">
+   <link rel="stylesheet" href="css/cookies.css">
+    <link rel="stylesheet" href="css/popups.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Open+Sans:wght@300;600&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <header>
+        <div class="top-header">
+            <div class="logo-container">
+                <a href="index.html"><img src="img/logosf.png" alt="Logo da Empresa"></a>
+            </div>
+                <div class="menu-toggle">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+                <nav>
+                    <a href="index.html">Início</a>
+                    <a href="quemsomos.html">Quem Somos</a>
+                    <a href="oprojeto.html">Projeto</a>
+                    <a href="comoajudar.html">Como Ajudar</a>
+                    <a href="#">Contato</a>
+                </nav>
+        </div>
+        <div class="carousel">
+            <div class="carousel-text" id="carousel-text"><h1>Transforme vidas com sua doação</h1></div>
+            <img src="img/_Banner (1).png" alt="image1">
+            <!-- <img src="img/image1.png" alt="image1"> -->
+            <!--  <img src="img/image2.png" alt="image2" style="display: none;"> -->
+            <div class="carousel-controls">
+                <button id="prev">&#10094;</button>
+                <button id="next">&#10095;</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="hero">
+        <h2>Juntos podemos fazer a diferença</h2>
+        <p>O nosso projeto visa criar oportunidades para comunidades carentes. Cada doação é um passo para construir um futuro mais inclusivo e justo.</p>
+        <a href="comoajudar.html">Doe Agora</a>
+    </div>
+
+    <section class="features">
+        <div class="feature">
+            <h3>Impacto Positivo</h3>
+            <p>Ajude-nos a proporcionar educação, saúde e oportunidades para quem mais precisa.</p>
+        </div>
+        <div class="feature">
+            <h3>Transparência</h3>
+            <p>Saiba exatamente como sua doação será utilizada e o impacto que ela causará.</p>
+        </div>
+        <div class="feature">
+            <h3>Comunidade</h3>
+            <p>Participe de uma rede de pessoas engajadas em criar mudanças significativas.</p>
+        </div>
+    </section>
+
+    <section class="cta" id="doe-agora">
+        <h2>Faça sua doação agora</h2>
+        <p>Sua contribuição nos ajuda a construir um mundo mais inclusivo e melhor para todos.</p>
+        <a href="comoajudar.html">Quero Doar</a>
+    </section>
+<!-- ========== POPUPS: COOKIES + EVENTO ========== -->
+<!-- POPUP EVENTO -->
+<div class="overlay" id="eventPopup" aria-hidden="true" role="dialog" aria-labelledby="eventTitle">
+  <div class="card" role="document" aria-modal="true">
+    <img src="img/Folder (1).png" alt="Banner do Evento" class="event-image" />
+    <div class="event-body">
+      <h2 id="eventTitle" class="event-title">🎉 Participe do Nosso Evento Especial!</h2>
+      <p class="event-desc">Uma tarde de inclusão, aprendizado e diversão. Garanta já seu ingresso na Sympla.</p>
+      <div class="event-buttons">
+        <a id="symplaLink" href="https://www.sympla.com.br/evento/evento-inclusivo-de-suporte-educacional-especializado-para-familiascriancas-e-adolescentes-atipicas/3163341" target="_blank" rel="noopener" class="btn btn-primary">Ver no Sympla</a>
+        <button id="closeEventBtn" class="btn btn-secondary">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- POPUP COOKIES Política de Privacidade -->
+    <div class="cookie-popup overlay" id="cookiePopup">
+        <div class="popup-content">
+            <h3>Política de Privacidade e Cookies 🍪</h3>
+            <p>Atenção utilizamos cookies para melhorar a sua experiência com nosso site de acordo com a nossa <a href="privaty.html" target="_blank">Política de Privacidade</a> e ao continuar navegando, você concorda com estas condições.</p>
+            <button class="accept-btn" onclick="acceptCookies()">Aceitar</button>
+        </div>
+    </div>
+<!-- Importar JS -->
+    <footer>
+        <p>© 2024 Projeto Inclusão Mais +. Todos os direitos reservados.</p>
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="js/cookies.js"></script>
+    <script src="js/popups.js"></script>
+    
+    
+
+</body>
+</html>

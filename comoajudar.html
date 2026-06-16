@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como posso Ajudar - Projeto Inclusão Mais +</title>
+    <link rel="icon" type="image/svg+xml" href="img/icon/favicon.svg" />
+    <link rel="shortcut icon" href="img/icon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="img/icon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Inclusão Mais+" />
+    <link rel="manifest" href="img/icon/site.webmanifest" />
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Open+Sans:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="top-header">
+            <div class="logo-container">
+                <a href="index.html"><img src="img/logosf.png" alt="Logo da Empresa"></a>
+            </div>
+            <div class="menu-toggle" id="menu-toggle">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            <nav id="nav-menu">
+                <a href="index.html">Início</a>
+                <a href="quemsomos.html">Quem Somos</a>
+                <a href="oprojeto.html">Projeto</a>
+                <a href="comoajudar.html">Como Ajudar</a>
+                <a href="#">Contato</a>
+            </nav>
+        </div>
+    </header>
+    <div class="cta">
+        <h2>Contribua com o Nosso Projeto Social</h2>
+        <p>Escolha uma opção de assinatura ou faça uma doação única</p> 
+    </div>
+    <section> 
+        <div class="alert">
+            Para doações acima de <strong>R$ 250,00</strong>, entre em contato conosco pelo <a href="https://chat.whatsapp.com/JXx3qV9i0ys9AEaB8TnhiD?mode=wwc" target="_blank" style="color: #007bff; text-decoration: underline;">WhatsApp</a> para finalizar a sua contribuição.
+        </div>
+        <div class="containercard">
+            <div class="card">
+                <h3>Assinatura Básica</h3>
+                <p class="price">R$20/mês</p>
+                <p>Ajude mensalmente com um valor acessível.</p>
+                <a href="https://www.mercadopago.com.br/subscriptions/checkout?preapproval_plan_id=2c9380847b62931d017be1f7ef9f645b" name="MP-payButton" class='btn' target="_blank">Assinar Agora</a>
+                <br></br><br></br><strong class="price">BenefÍcios</strong><br></br>
+                <h3>Desconto em Loja Parceira</h3>
+            </div>
+    
+            <div class="card">
+                <h3>Assinatura Premium</h3>
+                <p class="price">R$50/mês</p>
+                <p>Contribuição maior para um impacto ainda mais significativo.</p>
+                <a href="https://www.mercadopago.com.br/subscriptions/checkout?preapproval_plan_id=2c93808494d5e4f10194d953cfa4029b" name="MP-payButton" class='btn' target="_blank">Assinar Agora</a>
+                <br></br><br></br><strong class="price">BenefÍcios</strong><br></br>
+                <h3>Desconto em Óticas Parceira</h3>
+                <h3>Desconto em Loja Parceira</h3>
+            </div>
+    
+            <div class="card">
+                <h3>Doação Única</h3>
+                <p class="price">Escolha o valor</p>
+                <p>Doe o quanto quiser, de forma única e sem compromisso.</p>
+                <a a href="https://www.mercadopago.com.br/subscriptions/checkout?preapproval_plan_id=2c93808494d5e4dd0194d958ee2b02d0" name="MP-payButton" class='btn' target="_blank">Fazer Doação</a>
+            </div>
+            <div class="card">
+                <h3>Doe via PIX</h3>
+                <p>Escaneie o QR Code abaixo para realizar sua doação:</p>
+                <img src="img/qrcode-pix.png" alt="QR Code para doação via PIX">
+                <p><strong class="price">Atenção:</strong><br>Confira as informações do pix antes de fazer sua Doação!. 
+                <br><strong>Finalidade:</strong> Projeto Inclusão Mais + <br></p>
+            </div>
+            <div class="card">
+                <h3>Doe com Bitcoin</h3>
+                <p>Contribua usando Bitcoin. Rápido, seguro e fácil.</p>
+                <img src="img/qrcode-bitcoin.png" alt="QR Code para doação via Bitcoin">
+                <p><strong class="price">Atenção:</strong><br><strong>
+                    O valor mínimo para depósitos em Bitcoin (BTC) é de 0,00001000 BTC.</strong><br></br>O envio de valores abaixo do mínimo serão descartados pelo sistema do Mercado Bitcoin.
+                    Deposite somente saldo Bitcoin (BTC) através da rede BITCOIN para este endereço:<br>
+                    <p>
+                    <strong>Endereço:</strong><br><span id="endereco">1BKZzPFdMcKzS8UwaMf8VTjufGr6F4SxSk</span>
+                    <!-- Ícone de copiar -->
+                    <svg onclick="copiarEndereco()" class="copiar-icone" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 18H8V7h11v16z"/>
+                    </svg>
+                    <span id="copiado">Endereço btc Copiado!</span>
+                    <br><strong>Finalidade:</strong> Projeto Inclusão Mais + <br></p>
+                    </p>
+            </div>
+        </div>
+    </section>             
+
+<section class="features">
+    <div class="feature">
+        <h3>Impacto Positivo</h3>
+        <p>Ajude-nos a proporcionar educação, saúde e oportunidades para quem mais precisa.</p>
+    </div>
+    <div class="feature">
+        <h3>Transparência</h3>
+        <p>Siga nos nas redes sociais e saiba exatamente como sua doação será utilizada e o impacto que ela causará.</p>
+    </div>
+    <div class="feature">
+        <h3>Comunidade</h3>
+        <p>Participe de uma rede de pessoas engajadas em criar mudanças significativas.</p>
+    </div>
+</section>
+
+<section class="cta" id="doe-agora">
+    <h2>Faça sua doação agora</h2>
+    <p>Sua contribuição nos ajuda a construir um mundo mais inclusivo e melhor para todos.</p>
+    <a href="comoajudar.html">Quero Doar</a>
+</section>
+</div>
+    <footer>
+        <p>© 2024 Projeto Inclusão Mais +. Todos os direitos reservados.</p>
+    </footer>
+    
+ <script src="js/menutop.js"></script>
+ <script src="js/integramp.js"></script>
+ <script src="js/copiar.js"></script>
+</body>
+</html>
